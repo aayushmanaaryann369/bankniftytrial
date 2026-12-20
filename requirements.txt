@@ -1,0 +1,11 @@
+aiohttp==3.9.5
+websockets>=14.0
+protobuf>=5.26.1
+huggingface_hub==0.23.0
+pytz==2024.1
+requests==2.31.0
+python-dotenv==1.0.1
+psutil==5.9.8
+asyncpg==0.29.0
+numpy==1.26.4
+pandas>=2.0.0
